@@ -4,7 +4,7 @@ name: License Check
 on: [push, pull_request]
 permissions:
   contents: read
-
+ ji
 jobs:
   license-check:
     runs-on: ubuntu-latest
